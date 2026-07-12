@@ -9,7 +9,7 @@ This project implements a browser-based voice assistant that communicates with a
 ```text
                    +----------------+
                    |      LLM       |
-                   | Finds results  |
+                   | Finds result   |
                    +-------+--------+
                            |
                            |
@@ -18,7 +18,7 @@ This project implements a browser-based voice assistant that communicates with a
 +-------------+     +------+------+
       |                    ^
       |                    |
-      | WebSocket          | WebSocket
+      |                    | WebSocket sideband connection
       | WebRTC             |
       v                    |
 +-------------+------------+
